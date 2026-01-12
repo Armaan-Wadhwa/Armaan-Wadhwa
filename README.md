@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 As a hands-on AI/ML engineer, I specialize in transforming complex data and security problems into production-ready solutions. My core strength lies in Python-based machine learning, intelligent automation, and building end-to-end pipelines that move seamlessly from data acquisition to actionable insights. I bring practical experience across cybersecurity, real-time systems, and web technologies, with a strong foundation in classical ML and active expansion into deep learning and modern AI stacks.<br><br>Technical Impact & Leadership:<br>I’ve built a government-grade phishing detection system under the NCIIPC Startup India AI Grand Challenge and developed AgriVision, a real-time smart farming monitoring platform integrating sensors and ML-driven decision logic. Beyond engineering, I’ve led national-level technical initiatives as Convener of SCIE, managed client-facing freelance projects, and consistently delivered results through clear communication and disciplined execution.<br>
 
 
